@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DY Portfolio</title>
+
+<link rel="stylesheet" href="index.css">
+<script src="script.js" defer></script>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+<link href="https://fonts.cdnfonts.com/css/nebula-2" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<header>
+    <div class="logo">
+    Port<span>folio</span>
+    </div>
+
+    <div class="nav-bar">
+    <nav class="nav-links"  id="navLinks">
+        <ul>
+            <li><a href="#home" class="active">HOME</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="project.html">PROJECT</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+        </ul>
+    </nav>
+    </div>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu">
+    <span></span><span></span><span></span>
+    </button>
+
+</header>
+
+
+<section class="hero">
+    <div class="hero-text">
+        <div class="hero-top" data-animate="fade-left">
+    <h4>ALWAYS AVAILABLE FOR HIRE</h4>
+        </div>
+    <h1 data-animate="fade-left">Hi, I'm <span>Adeoye Daniel</span></h1>
+    <h3 data-animate="fade-left">Graphics Designer, Front-End Web Developer and Project Manager.</h3>
+    <p data-animate="fade-left">
+        I build modern, responsive, and high-performance digital experiences using clean code, creative 
+        digital thinking and seemless functionality.
+    </p>
+    <div class="hero-buttons" data-animate="fade-left">
+        <a href="project.html" class="button-primary">View Projects</a>
+        <a href="contact.html" class="button-secondary">Contact Me</a>
+    </div>
+    </div>
+
+    <div class="hero-image" data-animate="fade-right">
+        <div class="badge badge-creative-thinking"><i class="fa-solid fa-lightbulb"></i>Creative Thinking</div>
+        <div class="badge badge-clean-code"><i class="fa-solid fa-code"></i>Clean Code</div>
+        <div class="badge badge-seamless"><i class="fa-solid fa-gears"></i>Seamless Functionality</div>
+
+        <img src="image/3.png" alt="profile">
+    </div>
+</section>
+
+
+<section class="work">
+    <div class="work-head" data-animate="fade-down">
+      <span class="eyebrow"><h4>HOW I WORK</h4></span>
+      <h2>Three disciplines, one deliverable.</h2>
+      <p>Most developers hand off to a designer, and most designers hand off to a PM. I collapse that chain — which means fewer handoffs, fewer misunderstandings, and fewer surprises near a deadline.</p>
+    </div>
+
+    <div class="pillars">
+      <div class="pillar" data-animate="fade-right">
+        <div class="tag">DESIGN</div>
+        <h3>Visual systems, not just pretty screens</h3>
+        <p>Typography, color, and layout decisions made with intent — grounded in the brand and the user, not default templates.</p>
+      </div>
+      <div class="pillar" data-animate="fade-down">
+        <div class="tag">CODE</div>
+        <h3>Clean, responsive, accessible</h3>
+        <p>Semantic HTML, maintainable CSS, and JavaScript that does exactly what it needs to — nothing more, nothing brittle.</p>
+      </div>
+      <div class="pillar" data-animate="fade-left">
+        <div class="tag">MANAGE</div>
+        <h3>Scoped, tracked, delivered</h3>
+        <p>Every project gets broken into tickets, a timeline, and a definition of done — so nothing slips through the cracks.</p>
+      </div>
+    </div>
+</section>
+
+
+<section class="number">
+    <div class="number-head" data-animate="fade-down">
+      <h4>BY THE NUMBERS</h4>
+      <h2>Numbers That Speaks For Themselves</h2>
+    </div>
+
+    <div class="number-cards">
+      <div class="number-card" data-animate="fade-right">
+        <h3><span>0</span>%</h3>
+        <p>Compromise to quality</p>
+      </div>
+
+      <div class="number-card" data-animate="fade-right" data-delay="1">
+        <h3><span>2</span>+</h3>
+        <p>Years of experience</p>
+      </div>
+
+      <div class="number-card" data-animate="fade-right" data-delay="2">
+        <h3><span>10</span>+</h3>
+        <p>Digital products delivered</p>
+      </div>
+
+      <div class="number-card" data-animate="fade-right" data-delay="3">
+        <h3><span>100</span>%</h3>
+        <p>Detail focused</p>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="cta" id="cta" aria-labelledby="cta-heading">
+  <div class="cta__inner" data-animate="zoom-in">
+    <p class="cta__eyebrow"><span class="cta__dot" aria-hidden="true"></span>Available for new projects</p>
+
+    <a href="contact.html" class="cta__link">
+      <span class="cta__link-text" id="ctaHeading"><h1>Contact me</h1></span>
+      <svg class="cta__arrow" viewBox="0 0 48 48" aria-hidden="true">
+        <circle cx="24" cy="24" r="22"></circle>
+        <path d="M17 31 L31 17 M20 17 H31 V28"></path>
+      </svg>
+    </a>
+
+  </div>
+</section>
+
+
+<footer class="site-footer wrap">
+  <div class="footer-row">
+    <span>© <span data-year></span> ADEOYE DANIEL. Built with HTML, CSS & JavaScript.</span>
+    <div class="footer-links">
+      <a href="mailto:you@example.com">Email</a>
+      <a href="#">GitHub</a>
+      <a href="#">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

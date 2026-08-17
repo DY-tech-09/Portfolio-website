@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DY Portfolio — Projects</title>
+
+<link rel="stylesheet" href="project.css">
+<script src="script.js" defer></script>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+<link href="https://fonts.cdnfonts.com/css/nebula-2" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<header>
+    <div class="logo">
+    Port<span>folio</span>
+    </div>
+
+    <div class="nav-bar">
+    <nav class="nav-links" id="navLinks">
+        <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="project.html" class="active">PROJECT</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+        </ul>
+    </nav>
+    </div>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu">
+    <span></span><span></span><span></span>
+    </button>
+</header>
+
+
+<section class="proj-hero">
+  <p class="proj-eyebrow" data-animate="fade-down">Selected Work</p>
+  <h1 data-animate="fade-down">Projects that connect design<br>and development.</h1>
+  <p data-animate="fade-up">
+    A mix of live front-end builds and graphic design work. 
+    Click any screenshot for a larger view. Web projects also include a live site link.
+  </p>
+
+  <div class="proj-filters" data-animate="fade-up" data-delay="1">
+    <button class="proj-filter active" data-filter="all">All</button>
+    <button class="proj-filter" data-filter="web">Web Development</button>
+    <button class="proj-filter" data-filter="design">Graphics Design</button>
+  </div>
+</section>
+
+
+<!-- ===================== WEB DEVELOPMENT ===================== -->
+<section class="proj-section" id="web-section" data-category="web">
+  <div class="proj-section-head" data-animate="fade-down">
+    <h2>Web Development</h2>
+    <p>Custom front-end builds — responsive, clean, and production-ready.</p>
+  </div>
+
+  <div class="proj-grid">
+
+    <!-- Web 1 -->
+    <article class="proj-card" data-animate="fade-right" data-category="web">
+      <div class="proj-thumb" onclick="openProj('image/portfolio.png', 'Portfolio Website')">
+        <img src="image/portfolio.png" alt="Portfolio Website">
+        <div class="proj-thumb-overlay"><span>View Screenshot</span></div>
+      </div>
+      <div class="proj-body">
+        <span class="proj-type">Web Development</span>
+        <h3 class="proj-title">Portfolio Website</h3>
+        <p class="proj-desc">Fully responsive multi-page portfolio with smooth scroll animations, project overlays, and a clean dark UI system.</p>
+        <div class="proj-tags">
+          <span class="proj-tag">HTML5</span>
+          <span class="proj-tag">CSS3</span>
+          <span class="proj-tag">JavaScript</span>
+        </div>
+        <div class="proj-actions">
+          <a href="https://danielportfoliowork.netlify.app/" target="_blank" rel="noopener" class="proj-btn proj-btn-primary">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Site
+          </a>
+          <button class="proj-btn proj-btn-ghost" onclick="openProj('image/portfolio.png', 'Portfolio Website')">
+            Screenshot
+          </button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Web 2 -->
+    <article class="proj-card" data-animate="fade-right" data-delay="1" data-category="web">
+      <div class="proj-thumb" onclick="openProj('image/music.png', 'Music App Landing Page')">
+        <img src="image/music.png" alt="Music App Landing Page">
+        <div class="proj-thumb-overlay"><span>View Screenshot</span></div>
+      </div>
+      <div class="proj-body">
+        <span class="proj-type">Web Development</span>
+        <h3 class="proj-title">Music App Landing Page</h3>
+        <p class="proj-desc">Modern one-page site for a music app where users can download the app.</p>
+        <div class="proj-tags">
+          <span class="proj-tag">HTML5</span>
+          <span class="proj-tag">CSS3</span>
+          <span class="proj-tag">JavaScript</span>
+        </div>
+        <div class="proj-actions">
+          <a href="https://danielmusiclove.netlify.app/" target="_blank" rel="noopener" class="proj-btn proj-btn-primary">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Site
+          </a>
+          <button class="proj-btn proj-btn-ghost" onclick="openProj('image/music.png', 'Music App Landing Page')">
+            Screenshot
+          </button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Web 3 -->
+    <article class="proj-card" data-animate="fade-right" data-delay="2" data-category="web">
+      <div class="proj-thumb" onclick="openProj('image/fitness.png', 'Fitness Website')">
+        <img src="image/fitness.png" alt="Fitness Website">
+        <div class="proj-thumb-overlay"><span>View Screenshot</span></div>
+      </div>
+      <div class="proj-body">
+        <span class="proj-type">Web Development</span>
+        <h3 class="proj-title">Fitness Website</h3>
+        <p class="proj-desc">Fitness website where users can register for different plans and different services and new time users can also contact the administration</p>
+        <div class="proj-tags">
+          <span class="proj-tag">HTML5</span>
+          <span class="proj-tag">CSS3</span>
+          <span class="proj-tag">JavaScript</span>
+        </div>
+        <div class="proj-actions">
+          <a href="https://dan-x-fitness.netlify.app/" target="_blank" rel="noopener" class="proj-btn proj-btn-primary">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Site
+          </a>
+          <button class="proj-btn proj-btn-ghost" onclick="openProj('image/fitness.png', 'Fitness Website')">
+            Screenshot
+          </button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Web 4 -->
+    <article class="proj-card" data-animate="fade-right" data-category="web">
+      <div class="proj-thumb" onclick="openProj('image/glow.png', 'Cosmetics Business Website')">
+        <img src="image/glow.png" alt="Cosmetics Business Website">
+        <div class="proj-thumb-overlay"><span>View Screenshot</span></div>
+      </div>
+      <div class="proj-body">
+        <span class="proj-type">Web Development</span>
+        <h3 class="proj-title">Cosmetics Business Website</h3>
+        <p class="proj-desc">A business website where users can buy any cosmetics product of their choice.</p>
+        <div class="proj-tags">
+          <span class="proj-tag">HTML5</span>
+          <span class="proj-tag">CSS3</span>
+          <span class="proj-tag">JavaScript</span>
+        </div>
+        <div class="proj-actions">
+          <a href="https://glowwruby.netlify.app/" target="_blank" rel="noopener" class="proj-btn proj-btn-primary">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Site
+          </a>
+          <button class="proj-btn proj-btn-ghost" onclick="openProj('image/glow.png', 'Cosmetics Business Website')">
+            Screenshot
+          </button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Web 5 -->
+    <article class="proj-card" data-animate="fade-right" data-delay="1" data-category="web">
+      <div class="proj-thumb" onclick="openProj('image/clothing.png', 'Clothing Website')">
+        <img src="image/clothing.png" alt="Clothing Website">
+        <div class="proj-thumb-overlay"><span>View Screenshot</span></div>
+      </div>
+      <div class="proj-body">
+        <span class="proj-type">Web Development</span>
+        <h3 class="proj-title">Clothing Website</h3>
+        <p class="proj-desc">Clothing websites where people can shop, and brose list of available clothings.</p>
+        <div class="proj-tags">
+          <span class="proj-tag">HTML5</span>
+          <span class="proj-tag">CSS3</span>
+          <span class="proj-tag">JavaScript</span>
+        </div>
+        <div class="proj-actions">
+          <a href="https://dyclothing.netlify.app/" target="_blank" rel="noopener" class="proj-btn proj-btn-primary">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Site
+          </a>
+          <button class="proj-btn proj-btn-ghost" onclick="openProj('image/clothing.png', 'Clothing Website')">
+            Screenshot
+          </button>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+
+<!-- ===================== GRAPHICS DESIGN ===================== -->
+<section class="proj-section" id="design-section" data-category="design">
+  <div class="proj-section-head" data-animate="fade-down">
+    <h2>Graphics Design</h2>
+    <p>Brand identities, social kits, and visual systems crafted in CorelDRAW, Canva & Photoshop.</p>
+  </div>
+
+  <div class="proj-grid">
+
+    <!-- Design 1 -->
+    <article class="proj-card design" data-animate="fade-right" data-category="design">
+      <div class="proj-thumb" onclick="openProj('image/magazine.jpg', 'Magazine Design')">
+        <img src="image/magazine.jpg" alt="Magazine Design">
+        <div class="proj-thumb-overlay"><span>View Full Image</span></div>
+      </div>
+      <div class="proj-body">
+        <span class="proj-type">Graphics Design</span>
+        <h3 class="proj-title">Magazine Design</h3>
+        <p class="proj-desc">High Fashion Magazine Design for advertisement and ready to print.</p>
+        <div class="proj-tags">
+          <span class="proj-tag">CorelDRAW</span>
+        </div>
+        <div class="proj-actions">
+          <button class="proj-btn proj-btn-primary" onclick="openProj('image/magazine.jpg', 'Magazine Design')">
+            View Design
+          </button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Design 2 -->
+    <article class="proj-card design" data-animate="fade-right" data-delay="1" data-category="design">
+      <div class="proj-thumb" onclick="openProj('image/bookcover.jpg', 'Book Cover Design')">
+        <img src="image/bookcover.jpg" alt="Book Cover Design">
+        <div class="proj-thumb-overlay"><span>View Full Image</span></div>
+      </div>
+      <div class="proj-body">
+        <span class="proj-type">Graphics Design</span>
+        <h3 class="proj-title">Book Cover Design</h3>
+        <p class="proj-desc">3D Book Cover Design showing both the front and the back page.</p>
+        <div class="proj-tags">
+          <span class="proj-tag">Corel Draw</span>
+          <span class="proj-tag">Photoshop</span>
+        </div>
+        <div class="proj-actions">
+          <button class="proj-btn proj-btn-primary" onclick="openProj('image/bookcover.jpg', 'Book Cover Design')">
+            View Design
+          </button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Design 3 -->
+    <article class="proj-card design" data-animate="fade-right" data-delay="2" data-category="design">
+      <div class="proj-thumb" onclick="openProj('image/flyer.jpg', 'Flyer Design')">
+        <img src="image/flyer.jpg" alt="Flyer Design">
+        <div class="proj-thumb-overlay"><span>View Full Image</span></div>
+      </div>
+      <div class="proj-body">
+        <span class="proj-type">Graphics Design</span>
+        <h3 class="proj-title">Flyer Design</h3>
+        <p class="proj-desc">Flyer for promotion of a clothing store brand.</p>
+        <div class="proj-tags">
+          <span class="proj-tag">Corel Draw</span>
+        </div>
+        <div class="proj-actions">
+          <button class="proj-btn proj-btn-primary" onclick="openProj('image/flyer.jpg', 'Flyer Design')">
+            View Design
+          </button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Design 4 -->
+    <article class="proj-card design" data-animate="fade-right" data-category="design">
+      <div class="proj-thumb" onclick="openProj('image/receipt.jpg', 'Receipt Design')">
+        <img src="image/receipt.jpg" alt="Receipt Design">
+        <div class="proj-thumb-overlay"><span>View Full Image</span></div>
+      </div>
+      <div class="proj-body">
+        <span class="proj-type">Graphics Design</span>
+        <h3 class="proj-title">Receipt Design</h3>
+        <p class="proj-desc">Custom made ready to print and use receipt for businesses. </p>
+        <div class="proj-tags">
+          <span class="proj-tag">Canva</span>
+        </div>
+        <div class="proj-actions">
+          <button class="proj-btn proj-btn-primary" onclick="openProj('image/receipt.jpg', 'Receipt Design')">
+            View Design
+          </button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Design 5 -->
+    <article class="proj-card design" data-animate="fade-right" data-delay="1" data-category="design">
+      <div class="proj-thumb" onclick="openProj('https://placehold.co/1200x750/0a0a0d/0018D1?text=Marketing+Poster', 'Branding')">
+        <img src="https://placehold.co/800x500/0a0a0d/0018D1?text=Marketing+Poster" alt="Branding">
+        <div class="proj-thumb-overlay"><span>View Full Image</span></div>
+      </div>
+      <div class="proj-body">
+        <span class="proj-type">Graphics Design</span>
+        <h3 class="proj-title">Branding</h3>
+        <p class="proj-desc">Branding design consisiting of business card, logo and flyer</p>
+        <div class="proj-tags">
+          <span class="proj-tag">Corel Draw</span>
+          <span class="proj-tag">Photoshop</span>
+        </div>
+        <div class="proj-actions">
+          <button class="proj-btn proj-btn-primary" onclick="openProj('https://placehold.co/1200x750/0a0a0d/0018D1?text=Marketing+Poster', 'Branding')">
+            View Design
+          </button>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+
+<!-- ========== IMAGE OVERLAY (same pattern as certificates) ========== -->
+<div class="proj-overlay" id="projOverlay" onclick="closeProj(event)">
+  <div class="proj-popover">
+    <button class="proj-close" onclick="closeProj(event)" aria-label="Close">&times;</button>
+    <img id="projFullImg" src="" alt="">
+    <p class="proj-full-label">
+      <span id="projFullLabel"></span>
+    </p>
+  </div>
+</div>
+
+
+<section class="cta" id="cta" aria-labelledby="cta-heading">
+  <div class="cta__inner" data-animate="zoom-in">
+    <p class="cta__eyebrow"><span class="cta__dot" aria-hidden="true"></span>Available for new projects</p>
+
+    <a href="contact.html" class="cta__link">
+      <span class="cta__link-text" id="ctaHeading"><h1>Start a project</h1></span>
+      <svg class="cta__arrow" viewBox="0 0 48 48" aria-hidden="true">
+        <circle cx="24" cy="24" r="22"></circle>
+        <path d="M17 31 L31 17 M20 17 H31 V28"></path>
+      </svg>
+    </a>
+
+  </div>
+</section>
+
+
+<footer class="site-footer wrap">
+  <div class="footer-row">
+    <span>© <span data-year></span> ADEOYE DANIEL. Built with HTML, CSS & JavaScript.</span>
+    <div class="footer-links">
+      <a href="mailto:you@example.com">Email</a>
+      <a href="#">GitHub</a>
+      <a href="#">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+
+
+<script>
+  // Project image overlay (mirrors certificate behaviour)
+  function openProj(imgSrc, label) {
+    document.getElementById('projFullImg').src = imgSrc;
+    document.getElementById('projFullImg').alt = label;
+    document.getElementById('projFullLabel').textContent = label;
+    document.getElementById('projOverlay').classList.add('active');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeProj(event) {
+    if (event.target.id === 'projOverlay' || event.target.classList.contains('proj-close')) {
+      document.getElementById('projFullImg').src = '';
+      document.getElementById('projOverlay').classList.remove('active');
+      document.body.style.overflow = '';
+    }
+  }
+
+  // Filter tabs
+  document.querySelectorAll('.proj-filter').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.proj-filter').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      const filter = btn.dataset.filter;
+      const webSection = document.getElementById('web-section');
+      const designSection = document.getElementById('design-section');
+
+      if (filter === 'all') {
+        webSection.style.display = '';
+        designSection.style.display = '';
+      } else if (filter === 'web') {
+        webSection.style.display = '';
+        designSection.style.display = 'none';
+      } else if (filter === 'design') {
+        webSection.style.display = 'none';
+        designSection.style.display = '';
+      }
+    });
+  });
+</script>
+
+</body>
+</html>

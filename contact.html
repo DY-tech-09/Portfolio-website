@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DY Portfolio</title>
+
+<link rel="stylesheet" href="contact.css">
+<script src="script.js" defer></script>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+<link href="https://fonts.cdnfonts.com/css/nebula-2" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<header>
+    <div class="logo">
+    Port<span>folio</span>
+    </div>
+
+    <div class="nav-bar">
+    <nav class="nav-links"  id="navLinks">
+        <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="project.html">PROJECT</a></li>
+            <li><a href="contact.html" class="active">CONTACT</a></li>
+        </ul>
+    </nav>
+    </div>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu">
+    <span></span><span></span><span></span>
+    </button>
+
+</header>
+
+
+<section class="main">
+    <div class="contact-head" data-animate="fade-down">
+      <span class="eyebrow"><h4>CONTACT</h4></span>
+        <h2>Let's Start With A Conversation</h2>
+        <p>Whether it's a role, a freelance project, or just a question about how something on this site was built — reach out.</p>
+    </div>
+
+    <div class="contact-grid">    
+      <div class="contact-form">
+        <form id="contact-form" novalidate>
+          <div class="field" data-animate="fade-left">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" />
+          </div>
+          <div class="field" data-animate="fade-left">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" />
+          </div>
+          <div class="field" data-animate="fade-left">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="What are you looking to build?"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send message</button>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+      </div>
+
+      <div class="contact-list">
+        <ul>
+          <li data-animate="fade-right">
+            <span class="k">EMAIL</span>
+            <a class="v" href="https://mail.google.com/mail/?view=cm&to=adeoyedaniel2009@gmail.com&su=Let's%20work%20together">adeoyedaniel2009@gmail.com</a>
+          </li>
+          <hr>
+          <li data-animate="fade-right">
+            <span class="k">GITHUB</span>
+            <a class="v" href="#" target="_blank" rel="noopener">github.com/yourhandle</a>
+          </li>
+          <hr>
+          <li data-animate="fade-right">
+            <span class="k">LINKEDIN</span>
+            <a class="v" href="https://www.linkedin.com/in/daniel-adeoye-564a4742a" target="_blank" rel="noopener">linkedin.com/in/daniel-adeoye-564a4742a</a>
+          </li>
+          <hr>
+          <li data-animate="fade-right">
+            <span class="k">Whatsapp</span>
+            <span class="v" href="https://wa.me/2348150447213?text=Hi%20Daniel%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20connect" target="_blank" rel="noopener">[Your city / remote]</span>
+          </li>
+        </ul>
+    </div>
+    </div>
+</section>
+
+
+<footer class="site-footer wrap">
+  <div class="footer-row">
+    <span>© <span data-year></span> ADEOYE DANIEL. Built with HTML, CSS & JavaScript.</span>
+    <div class="footer-links">
+      <a href="mailto:you@example.com">Email</a>
+      <a href="#">GitHub</a>
+      <a href="#">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+
+
+</body>
+
+<script>
+  
+const form = document.querySelector("#contact-form");
+  const status = document.querySelector("#form-status");
+  if (form && status) {
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = form.querySelector("#name").value.trim();
+      const email = form.querySelector("#email").value.trim();
+      const message = form.querySelector("#message").value.trim();
+
+      if (!name || !email || !message) {
+        status.style.color = "var(--red)";
+        status.textContent = "Please fill in every field before sending.";
+        return;
+      }
+
+      // Placeholder success state — replace with a real submit call.
+      status.style.color = "var(--green)";
+      status.textContent = `Thanks, ${name.split(" ")[0]} — this form isn't wired to a backend yet, but your message was validated correctly. Email me directly for now.`;
+      form.reset();
+    });
+  }
+
+</script>
+
+
+</html>
